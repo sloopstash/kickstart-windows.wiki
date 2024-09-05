@@ -30,7 +30,7 @@ Follow the instructions to build and manage Windows virtual machines using Vagra
 ### Windows
 Open the **Git Bash** terminal in **administrator** mode and use the below commands to build and manage Windows virtual machines effectively.
 
-```bash
+```powershell
 # Switch to Windows starter-kit directory.
 $ cd /opt/kickstart-windows
 
