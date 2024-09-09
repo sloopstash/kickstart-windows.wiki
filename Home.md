@@ -1,7 +1,7 @@
 > [!IMPORTANT]
-> To build virtual machines, disable **secure boot** and enable **virtualization** in machine BIOS settings. Entering the machine BIOS settings depends upon your brand and model, so please check the internet to find perfect way to do it. This has to be done in all sort of host machines whether Windows, Mac, or Linux.
+> To build VMs, disable **secure boot** and enable **virtualization** in machine BIOS settings. Entering the machine BIOS settings depends upon your brand and model, so please check the internet to find perfect way to do it. This has to be done in all sort of host machines whether Windows, Mac, or Linux.
 
-Please follow the instructions mentioned below to install and configure the tools required for creating and managing Windows virtual machines.
+Please follow the instructions mentioned below to install and configure the tools required for creating and managing Windows VMs.
 
 
 ## Install and configure VirtualBox
@@ -16,7 +16,7 @@ Please follow the instructions mentioned below to install and configure the tool
 - [How to install Vagrant on Windows, Mac, and Linux?](https://sloopstash.com/knowledge-base/how-to-install-vagrant-on-windows-mac-and-linux.html)
 
 
-## Download Windows starter-kit
+## Setup Windows starter-kit
 ### Windows
 ```powershell
 # Download Windows starter-kit from GitHub to local filesystem path.
