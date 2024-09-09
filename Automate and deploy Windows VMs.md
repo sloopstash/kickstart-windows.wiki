@@ -1,5 +1,6 @@
 ## Configure environment variables
-```bash
+### Supported environment variables
+```ini
 # Allowed values for $OS_NAME variable.
 * windows-10
 * windows-11
@@ -15,7 +16,10 @@
 # Allowed values for $HYPERVISOR variable.
 * virtualbox
 * vmware
+```
 
+### Set environment variables
+```bash
 # Store environment variables.
 $ export OS_NAME=windows-10
 $ export OS_ARCHITECTURE=amd64
@@ -25,10 +29,11 @@ $ export HYPERVISOR=virtualbox
 
 
 ## Manage Windows VMs using Vagrant
-Follow the instructions to build and manage Windows VMs using Vagrant.
-
 ### Windows
-Open the **Git Bash** terminal in **administrator** mode and use the below commands to build and manage Windows VMs effectively.
+You can use the below commands to create, deploy, and automate Windows VMs on the Windows operating system using Vagrant.
+
+1. Open the **Git Bash** terminal in **administrator** mode.
+2. Execute the below commands in the Git Bash terminal to build, deploy, and automate Windows VMs.
 
 ```powershell
 # Switch to Windows starter-kit directory.
@@ -51,11 +56,13 @@ $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagran
 
 # Destroy Windows VM using Vagrant.
 $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant destroy
-
 ```
 
 ### Mac and Linux
-Open the terminal and use the below commands to build and manage Windows VMs effectively.
+You can use the following commands to build, deploy, and automate Windows VMs on a Mac or Linux operating system using Vagrant.
+
+1. Open the terminal.
+2. Execute the below commands in the terminal to build, deploy, and automate Windows VMs.
 
 ```bash
 # Switch to Windows starter-kit directory.
