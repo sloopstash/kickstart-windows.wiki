@@ -23,7 +23,7 @@
 # Store environment variables.
 $ export OS_NAME=windows-10
 $ export OS_ARCHITECTURE=amd64
-$ export OS_EDITION=server
+$ export OS_EDITION=desktop
 $ export HYPERVISOR=virtualbox
 ```
 
@@ -41,12 +41,6 @@ $ cd /opt/kickstart-windows
 
 # Boot Windows VM using Vagrant.
 $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant up
-
-# SSH to Windows VM using Vagrant.
-$ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant ssh
-
-# Exit from Windows VM.
-$ exit
 
 # Halt Windows VM using Vagrant.
 $ VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant halt
@@ -70,12 +64,6 @@ $ cd /opt/kickstart-windows
 
 # Boot Windows VM using Vagrant.
 $ sudo VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant up
-
-# SSH to Windows VM using Vagrant.
-$ sudo VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant ssh
-
-# Exit from Windows VM.
-$ exit
 
 # Halt Windows VM using Vagrant.
 $ sudo VAGRANT_CWD=./vagrant/$OS_NAME/$HYPERVISOR/$OS_ARCHITECTURE/$OS_EDITION vagrant halt
